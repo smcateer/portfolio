@@ -11,7 +11,7 @@ tags:
   - pixel art
 ---
 
-When I was mucking around with my recent post, [Prime Harmony](https://smcateer.github.io/portfolio/prime-harmony/), I noticed an odd pattern. In the visualisation below, hold one of the arrows and see if you can see a shifting pattern near the top row. Now, look further down the image ... can you see what looks like a rotating or swirling pattern?
+When I was mucking around with my recent post, [Prime Harmony](https://smcateer.github.io/portfolio/prime-harmony/), I noticed an odd pattern. In the visualisation below, hold one of the arrows and see if you can see a shifting pattern near the top row. Now, look further down the image and press left until the image is narrower than it is tall ... can you see what looks like a rotating or swirling pattern?
 
 <div style="width:100%; max-width:800px; aspect-ratio:16/9; background:#000;">
   <iframe
