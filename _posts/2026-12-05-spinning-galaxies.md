@@ -27,15 +27,12 @@ The image below uses the prime numbers, as described in my earlier post on [Prim
 
 Hold down the right arrow in the widget above and concentrate on the first few rows of the image. You should see the rows sliding horizontally at different speeds, with the speed increasing as you go down the image.
 
-The explanation in this case is pretty simple. Imagine writing out a very long sequence of pixels, wrapping onto a new row every 100 pixels. Now increase the width to 101 pixels.
+The explanation in this case is pretty simple.
 
-(Zero counting) pixels O to 99 stay where they are on row 0. Pixel 100 moves from the start of row 1 to the end of row 0. Pixels 101-199 move right by one pixel to the start of row 1. Pixels 200 and 201 move from the start of row 2 to the end of row 1. This continues as you go further down the image with each row moving further to the left.
+The image below illustrates what's happening with a 10 by 10 grid changing into an 11 by 10 grid. Pixels 1 to 10 stay where they are on the first row. Pixel 11 moves from the start of second row to the end of the first row. On the second row Pixels 12-20 move right by one pixel, and pixels 21 and 22 move from the start of row 3 to the end of the second row. This pattern continues as you go further down with each subsequent row moving another pixel further to the right compared to the one before.
 
-<img
-  src="{{ '/assets/images/row_shifts.svg' | relative_url }}"
-  alt="Row displacement as the raster width increases from 10 to 11"
-  style="width:100%; max-width:800px; display:block; margin:1.5em auto;"
->
+![Row displacement as the raster width increases from 10 to 11]({{ '/assets/images/row_shifts.svg' | relative_url }})
+{: style="width: 100%; max-width: 800px; display: block; margin: 1.5em auto;" }
 
 ## Something a bit more interesting
 
