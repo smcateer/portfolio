@@ -17,7 +17,7 @@ The idea is simple: arrange the positive integers into rows, colouring the prime
 
 Move your mouse horizontally to explore the patterns, or use the arrow keys or on-screen buttons for finer control. Look for how the patterns of vertical black (non-prime) bars appear for numbers with a lot of small prime factors.
 
-<div style="width:100%; max-width:800px; aspect-ratio:1/1; background:#000;">
+<div style="width:100%; max-width:800px; aspect-ratio:16/9; background:#000;">
   <iframe
     src="https://smcateer.github.io/prime_harmony/"
     style="width:100%; height:100%; border:0;"
