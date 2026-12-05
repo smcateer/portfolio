@@ -1,7 +1,7 @@
 ---
-title: "Spinning galaxies in random noise"
+title: "Swirling disks in random noise"
 date: 2026-12-05
-permalink: spinning-galaxies/
+permalink: swirling-disks/
 published: true
 categories:
   - personal project
@@ -11,9 +11,7 @@ tags:
   - pixel art
 ---
 
-The image below uses the prime numbers, as described in my earlier post on [Prime Harmony](https://smcateer.github.io/portfolio/prime-harmony/), but for the purposes of this post almost any sufficiently irregular pattern would work just as well. In fact, too much regularity in the underlying data would obscure the effect I want to demonstrate.
-
-Click the circle between the arrows to substitute the primes with a fixed sequence of random black and white pixels.
+The image below uses the prime numbers, as described in my earlier post on [Prime Harmony](https://smcateer.github.io/portfolio/prime-harmony/), but for the purposes of this post any sufficiently irregular pattern would work just as well. In fact, too much regularity in the underlying pattern would obscure the effect I want to discuss.
 
 <div style="width:100%; max-width:800px; aspect-ratio:16/9; background:#000;">
   <iframe
@@ -27,19 +25,27 @@ Click the circle between the arrows to substitute the primes with a fixed sequen
 
 ## A simple shear
 
-Hold down the right arrow and concentrate on the first few rows of the image. You should see the rows moving horizontally at different speeds, with the speed increasing as you go down the image.
+Hold down the right arrow in the widget above and concentrate on the first few rows of the image. You should see the rows sliding horizontally at different speeds, with the speed increasing as you go down the image.
 
-The explanation is pretty simple. Imagine writing out a very long sequence of pixels, wrapping onto a new row every 100 pixels. Now increase the width to 101 pixels.
+The explanation in this case is pretty simple. Imagine writing out a very long sequence of pixels, wrapping onto a new row every 100 pixels. Now increase the width to 101 pixels.
 
-The first row stays where it is, the second row is offset by one pixel, the third by two pixels, the fourth by three pixels, and so on.
+(Zero counting) pixels O to 99 stay where they are on row 0. Pixel 100 moves from the start of row 1 to the end of row 0. Pixels 101-199 move right by one pixel to the start of row 1. Pixels 200 and 201 move from the start of row 2 to the end of row 1. This continues as you go further down the image with each row moving further to the left.
 
-As we continuously increase the width, each row moves at a constant speed, but that speed increases linearly with the row number. We are seeing a simple shear.
+<img
+  src="{{ '/assets/images/row_shifts.svg' | relative_url }}"
+  alt="Row displacement as the raster width increases from 10 to 11"
+  style="width:100%; max-width:800px; display:block; margin:1.5em auto;"
+>
 
 ## Something a bit more interesting
 
 Now try the same thing, but concentrate on the region where the height down the image is approximately equal to its width. You should see something resembling a flattened rotating disk, with pixels following curved trajectories. It is particularly noticeable along the right-hand boundary, but you can see it elsewhere across the image too.
 
-Sorry about the motion sickness.
+Sorry in advance for the motion sickness.
+
+The pattern here is not the same as the pattern in the first rows - the shearing up there looks more like some sort of rotation. I'll explain why.
+
+Counting the pixels from the top left and continuing along the 
 
 Unlike the motion near the top of the image, the trajectories here are parabolic.
 
