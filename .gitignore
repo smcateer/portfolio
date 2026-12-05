@@ -1,4 +1,22 @@
-_site
-.sass-cache
-.jekyll-metadata
-Gemfile.lock
+# Jekyll
+/_site/
+/.sass-cache/
+/.jekyll-cache/
+/.jekyll-metadata
+
+# Ruby / Bundler
+/.bundle/
+/vendor/bundle/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
