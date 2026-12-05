@@ -1,0 +1,88 @@
+---
+title: "Spinning galaxies in random noise"
+date: 2026-12-05
+permalink: spinning-galaxies/
+published: true
+categories:
+  - personal project
+tags:
+  - mathematics
+  - procedural art
+  - pixel art
+---
+
+The image below uses the prime numbers, as described in my earlier post on [Prime Harmony](https://smcateer.github.io/portfolio/prime-harmony/), but for the purposes of this post almost any sufficiently irregular pattern would work just as well. In fact, too much regularity in the underlying data would obscure the effect I want to demonstrate.
+
+Click the circle between the arrows to substitute the primes with a fixed sequence of random black and white pixels.
+
+<div style="width:100%; max-width:800px; aspect-ratio:16/9; background:#000;">
+  <iframe
+    src="https://smcateer.github.io/prime_harmony/"
+    style="width:100%; height:100%; border:0;"
+    title="Prime Harmony interactive pixel art"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+</div>
+
+## A simple shear
+
+Hold down the right arrow and concentrate on the first few rows of the image. You should see the rows moving horizontally at different speeds, with the speed increasing as you go down the image.
+
+The explanation is pretty simple. Imagine writing out a very long sequence of pixels, wrapping onto a new row every 100 pixels. Now increase the width to 101 pixels.
+
+The first row stays where it is, the second row is offset by one pixel, the third by two pixels, the fourth by three pixels, and so on.
+
+As we continuously increase the width, each row moves at a constant speed, but that speed increases linearly with the row number. We are seeing a simple shear.
+
+## Something a bit more interesting
+
+Now try the same thing, but concentrate on the region where the height down the image is approximately equal to its width. You should see something resembling a flattened rotating disk, with pixels following curved trajectories. It is particularly noticeable along the right-hand boundary, but you can see it elsewhere across the image too.
+
+Sorry about the motion sickness.
+
+Unlike the motion near the top of the image, the trajectories here are parabolic.
+
+To understand why, consider what happens when we increase the width by one pixel. By the time we get down to a depth roughly equal to the width of the image, we have added approximately an entire row's worth of pixels to the preceding rows.
+
+There is consequently a row whose contents are displaced vertically by one row, but not horizontally.
+
+The row immediately above it is also displaced vertically, but is additionally shifted one pixel to the right. The row immediately below it is shifted one pixel to the left. Two rows away, the horizontal displacement is two pixels, and so on.
+
+The important difference from the pattern at the top of the image is that the pixels are now moving between rows.
+
+As we continue increasing the width, a pixel encounters progressively different horizontal displacements. These accumulate. The row of zero horizontal displacement is itself moving downwards as the image gets wider, while the pixels are moving upwards.
+
+Following a pixel that starts in this row, its successive horizontal displacements are therefore 0, 2, 4, 6, 8, …
+
+Its cumulative horizontal displacement is 0, 0, 2, 6, 12, 20, …
+
+Meanwhile, its vertical displacement increases by one pixel at each step.
+
+Linear displacement in one direction and quadratic displacement in the other gives us a parabola.
+
+## More galaxies
+
+The same reasoning explains why another similar pattern appears at a height of approximately twice the width of the image.
+
+Here, increasing the width by one pixel adds about two rows' worth of pixels to the preceding rows. Instead of a vertical displacement of one row, we get a displacement of two rows, but the same principle applies. The cumulative horizontal displacement is still quadratic.
+
+There are also less distinct versions of the pattern at fractional multiples of the width, such as one-half, one-third and two-thirds.
+
+At half the width, for example, we have to increase the width by two pixels before the accumulated displacement corresponds to a whole row. The same parabolic motion is there, but the alignment only recurs every second frame, making the pattern less visually coherent.
+
+In general, at a height of approximately a/b times the width, increasing the width by b pixels produces a vertical displacement of approximately a rows.
+
+## It's not the primes
+
+After noticing this effect, I came across a [Hacker News discussion](https://news.ycombinator.com/item?id=44888548) from 2025 about a similar prime number visualisation, in which several people independently reported seeing spinning galaxies. One even posted a screen recording.
+
+Some of the explanations offered involved the regularities in the distribution of the primes, including the changing alignment of multiples of small prime numbers.
+
+But the primes have nothing to do with the underlying motion. Switch to the random pattern and the galaxies are still there. If anything, they are easier to see.
+
+I haven't been able to find an explanation online that accounts for the parabolic trajectories and their recurrence at these particular heights, although I'd be surprised if nobody had worked this out before.
+
+I think this could make a nice classroom demonstration. It's a surprisingly elaborate visual effect, but the mathematics needed to explain it amounts to little more than adding up an arithmetic progression and recognising a quadratic relationship.
+
+[View the source code on GitHub](https://github.com/smcateer/prime_harmony)
