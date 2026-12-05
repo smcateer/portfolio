@@ -43,7 +43,7 @@ To my eyes, the pattern at the top looks like a *somehow not quite right* parall
 
 ## It's not the primes
 
-In the Hacker News discussion, some of the explanations involved regularities in the distribution of the primes, but the primes have nothing to do with it — switching to random noise actually makes the effect more pronounced (click the circle between the arrows in the visualisation above to switch to a random pattern).
+In the Hacker News discussion, some of the explanations involved regularities in the distribution of the primes, but the primes have nothing to do with it ... switching to random noise actually makes the effect more pronounced (click the circle between the arrows in the visualisation above to switch to a random pattern).
 
 I think it would make a nice classroom demonstration because the pattern is a bit mysterious, it's an interesting exercise to figure out what's going on, and the mathematics isn't hard to work through.
 

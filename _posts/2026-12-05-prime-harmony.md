@@ -18,9 +18,9 @@ The idea is simple (and not particularly original) ... arrange the positive inte
 Move your mouse horizontally to explore the patterns, or use the arrow keys or on-screen buttons for finer control.
 
 A few things to note:
-* Numbers with a large number of small prime factors get a heap of vertical bands
-* Numbers one above or below such numbers, get those same bands, except running diagonally with a run/rise of 1 (at 2 away the run/rise is 2, and so on until the pattern is smooshed away)
-* For the prime numbers, the image looks a lot like noise (unless its neighbour has a lot of small prime factors, as above)
+* Numbers with a large number of small prime factors ("highly composite") get a heap of vertical bands
+* Numbers one above or below highly composite numbers, get those same bands, except running diagonally with a run/rise of 1 (at 2 away the run/rise is 2, and so on until the pattern is smooshed away)
+* For the prime numbers, the image looks more like noise (unless its neighbour is highly composite, and inherits those diagonal bands)
 
 <div style="width:100%; max-width:800px; aspect-ratio:16/9; background:#000;">
   <iframe
